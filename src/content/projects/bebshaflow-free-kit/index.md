@@ -11,7 +11,7 @@ kind: "Landing page concept"
 tags: ["Landing page", "Online sellers", "Bangladesh"]
 accent: "#c8461f"
 featured: false
-order: 4
+order: 13
 cover: ./cover.png
 coverAlt: "Full-page screenshot of the BebshaFlow Free Kit landing page: headline “Know your numbers. Understand your profit. Grow with confidence.”, a featured profit calculator, five more kit items, a “No catch, honestly” section and a sign-up form."
 ---

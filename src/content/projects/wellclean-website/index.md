@@ -11,8 +11,8 @@ kind: "AI-assisted website concept"
 stack: ["Lovable"]
 tags: ["Website concept", "Cleaning service", "Lead form"]
 accent: "#2f7bf6"
-featured: true
-order: 1
+featured: false
+order: 10
 links:
   demo: https://wellclean.lovable.app/   # published Lovable build of the concept
 cover: ./cover.png

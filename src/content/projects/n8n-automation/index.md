@@ -1,53 +1,35 @@
 ---
-title: "n8n Automation Work"
-tagline: "TODO: one line on what it is and who it is for"
-summary: "TODO: two or three sentences. What problem, what you built, why it matters."
-status: draft          # change to "published" only after everything below is real
-verified: false        # set to true once copy, links and assets are confirmed
-category: Automation # Product | Website | Automation
-kind: "Workflow automation"
-year: ""               # e.g. "2025"
-role: "TODO: e.g. Founder, design & build"
-stack: []              # e.g. ["Next.js", "Supabase", "n8n"]
-tags: []
-accent: "#2ee6a6"
-featured: false
-order: 11
-# client: "Only with permission"
-# cover: ./cover.jpg
-# coverAlt: "Describe the screenshot"
-# gallery:
-#   - src: ./screen-1.jpg
-#     alt: "Dashboard overview"
-#     caption: "Optional caption"
-# video:
-#   src: /videos/n8n-automation.mp4   # file placed in public/videos/
-#   poster: /videos/n8n-automation-poster.jpg
-# links:
-#   live: https://...
-#   repo: https://...
-#   demo: https://...
-# outcomes:                  # verified results only
-#   - label: "What changed"
-#     value: "Measured result"
+title: "n8n Outreach System"
+tagline: "A connected n8n system for outreach: lead generation, a personalized email writer, and an email sender working together."
+summary: "A connected n8n outreach system with three parts working together: lead generation, a personalized AI email writer, and an email sender. It keeps the process in one system instead of manual copy-paste. Presented as a system I built, with no client or revenue claim."
+status: published
+verified: true
+category: Automation
+stage: built
+kind: "n8n outreach automation"
+role: "Builder"
+stack: ["n8n"]
+tags: ["Lead generation", "AI email writer", "Email sender"]
+accent: "#7c5cff"
+featured: true
+order: 2
 ---
 
 ## Overview
 
-TODO: The context. What is this, who uses it, what state is it in today?
+A connected n8n system for outreach: lead generation, a personalized email writer, and an email sender working together.
 
-## The problem
+## What it does
 
-TODO: What was slow, manual, confusing or missing before?
+- Collects and organizes leads
+- Writes a personalized email for each lead with AI
+- Sends through connected workflows
+- Keeps the process in one system instead of manual copy-paste
 
-## What I built
+## Build detail
 
-TODO: The key pieces: pages, features, workflows. Only list what really exists.
+Built with n8n connected workflows. I can show screenshots or an animated workflow diagram in a walkthrough. I do not share the full workflow files.
 
-## Process
+## Honest note
 
-TODO: How you approached it, including where AI tools helped and where you made the calls.
-
-## Result
-
-TODO: What is true now. Use real numbers only if you measured them; otherwise describe the change.
+Presented as a system I built, with no client or revenue claim.

@@ -10,8 +10,8 @@ stageNote: "Frontend only. The screen shows the interface; calorie, water and we
 kind: "Frontend UI prototype"
 tags: ["Mobile UI", "Health", "Bangladesh"]
 accent: "#4ade80"
-featured: true
-order: 3
+featured: false
+order: 12
 cover: ./cover.png
 coverAlt: "Mobile landing screen of the FitKhabar AI prototype: dark green background, headline “Calorie tracking made for Bangladesh”, Calories, Water and Weight tiles, and Get Started and Sign In buttons."
 coverTrim: [2, 0, 0, 0]   # hides the capture tool's grey border (display only)

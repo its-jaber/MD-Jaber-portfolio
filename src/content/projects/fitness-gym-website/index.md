@@ -11,8 +11,8 @@ kind: "Website design concept"
 stack: ["Lovable"]
 tags: ["Website concept", "Fitness", "Landing page"]
 accent: "#e5383b"
-featured: true
-order: 2
+featured: false
+order: 11
 cover: ./cover.png
 coverAlt: "Full-page screenshot of the Fitness/Gym website concept: dark hero with red accents, class cards, three membership plans, coach profiles, member story, gallery, location and hours, and a sign-up form."
 ---

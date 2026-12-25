@@ -55,8 +55,8 @@ const socials = site.socials.filter((s) => s.url);
       <div class="about__intro">
         <p class="eyebrow" data-reveal>About</p>
         <h2 class="about__lead" data-split>
-          <span class="line-mask"><span style="--i:0">Founder first.</span></span>
-          <span class="line-mask"><span style="--i:1">Maker <em class="serif accent">with AI.</em></span></span>
+          <span class="line-mask"><span style="--i:0">Builder first.</span></span>
+          <span class="line-mask"><span style="--i:1">Automation <em class="serif accent">with AI.</em></span></span>
         </h2>
       </div>
       <div class="about__body">
@@ -67,11 +67,7 @@ const socials = site.socials.filter((s) => s.url);
               <div>
                 <dt>{f.label}</dt>
                 <dd>
-                  {'link' in f && site.founder.url ? (
-                    <a href={site.founder.url} target="_blank" rel="noopener noreferrer">{f.value} ↗</a>
-                  ) : (
-                    f.value
-                  )}
+                  {f.value}
                 </dd>
               </div>
             ))
@@ -81,14 +77,14 @@ const socials = site.socials.filter((s) => s.url);
     </div>
   </section>
 
-  <!-- Services -->
+  <!-- What I can help with -->
   <section class="section services" id="services">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow" data-reveal>What I work on</p>
+        <p class="eyebrow" data-reveal>Skills</p>
         <h2 data-split>
-          <span class="line-mask"><span style="--i:0">Four areas</span></span>
-          <span class="line-mask"><span style="--i:1">I <em class="serif accent">focus on.</em></span></span>
+          <span class="line-mask"><span style="--i:0">What I can</span></span>
+          <span class="line-mask"><span style="--i:1">help <em class="serif accent">with.</em></span></span>
         </h2>
       </div>
       <ol class="services__list">
@@ -113,8 +109,8 @@ const socials = site.socials.filter((s) => s.url);
         <div>
           <p class="eyebrow" data-reveal>Selected work</p>
           <h2 data-split>
-            <span class="line-mask"><span style="--i:0">Products, sites</span></span>
-            <span class="line-mask"><span style="--i:1">& <em class="serif accent">automations.</em></span></span>
+            <span class="line-mask"><span style="--i:0">Automation proof,</span></span>
+            <span class="line-mask"><span style="--i:1">not <em class="serif accent">concepts.</em></span></span>
           </h2>
         </div>
         {featured.length > 0 && <a class="btn btn--ghost" href="/work" data-reveal>View all projects <span class="arrow" aria-hidden="true">→</span></a>}
@@ -128,7 +124,7 @@ const socials = site.socials.filter((s) => s.url);
     <div class="container">
       <div class="section-head">
         <p class="eyebrow" data-reveal>How I work</p>
-        <h2 data-split><span class="line-mask"><span>From idea <em class="serif accent">to working version.</em></span></span></h2>
+        <h2 data-split><span class="line-mask"><span>Understand, build, <em class="serif accent">test, hand off.</em></span></span></h2>
       </div>
       <ol class="process__list">
         {
@@ -150,15 +146,15 @@ const socials = site.socials.filter((s) => s.url);
     <div class="container contact__inner">
       <p class="eyebrow" data-reveal>Contact</p>
       <h2 class="contact__title" data-split>
-        <span class="line-mask"><span style="--i:0">Have a process</span></span>
-        <span class="line-mask"><span style="--i:1">worth <em class="serif accent">automating?</em></span></span>
+        <span class="line-mask"><span style="--i:0">Open to a remote</span></span>
+        <span class="line-mask"><span style="--i:1">junior role or <em class="serif accent">paid trial?</em></span></span>
       </h2>
       <p class="contact__lead" data-reveal style="--d:200">
-        Tell me what your business does today and where time goes. I’ll reply honestly about whether and how I can help.
+        I am available for remote work from Bangladesh. A small paid trial task is a good first step: one workflow, one chatbot fix, or one automation test. If it works well, we continue.
       </p>
       <div class="contact__actions" data-reveal style="--d:300">
         <Magnetic client:visible strength={0.25}>
-          <a class="btn contact__mail" href={`mailto:${site.email}?subject=Project%20enquiry`}>
+          <a class="btn contact__mail" href={`mailto:${site.email}?subject=Remote%20role%20%2F%20paid%20trial%20-%20MD%20Jaber`}>
             {site.email} <span class="arrow" aria-hidden="true">→</span>
           </a>
         </Magnetic>
