@@ -5,11 +5,12 @@ import { z } from 'astro/zod';
 export const categories = ['Product', 'Website', 'Automation'] as const;
 
 /** How finished a project is. Always shown as a label so concept work is never mistaken for client work. */
-export const stages = ['concept', 'prototype', 'live'] as const;
+export const stages = ['concept', 'prototype', 'live', 'built'] as const;
 export const stageLabels: Record<(typeof stages)[number], { label: string; note: string }> = {
   concept: { label: 'Concept', note: 'A design concept, not a live client project.' },
   prototype: { label: 'UI prototype', note: 'Frontend only: the screens show the interface and may not reflect working functionality.' },
   live: { label: 'Live', note: '' },
+  built: { label: 'Built system', note: 'A system I built and tested, presented as project proof with no client or revenue claim.' },
 };
 
 /**
@@ -91,7 +92,7 @@ const projects = defineCollection({
         if (!p.verified) problems.push('`verified: true` is required');
         if (!p.stage) problems.push('a `stage` (concept | prototype | live) is required');
         if (p.privacyReview?.pending) problems.push('screenshots are awaiting a privacy review (`privacyReview.pending: true`)');
-        if (!p.cover) problems.push('a `cover` image is required');
+        // Cover is optional: system proof without a real screenshot must not use a fake image.
         if (p.cover && !p.coverAlt) problems.push('`coverAlt` is required');
         const text = [p.title, p.tagline, p.summary, p.kind, p.role ?? ''].join(' ');
         if (/TODO/i.test(text)) problems.push('title/tagline/summary/kind/role still contain TODO');

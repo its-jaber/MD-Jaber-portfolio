@@ -9,19 +9,19 @@ const cards = await Promise.all(projects.map(toCard));
 const drafts = cards.filter((c) => c.draft).length;
 ---
 
-<BaseLayout title="Work" description="Project Explorer: product, website and automation work by Md Jaber, made with AI-assisted tools.">
+<BaseLayout title="Work" description="Automation proof by MD Jaber: AI support agent, n8n outreach system and WhatsApp automation, plus earlier concept work clearly labelled.">
   <section class="page-head">
     <div class="container">
       <p class="eyebrow" data-reveal>Project Explorer</p>
       <h1 class="page-head__title" data-split>
-        <span class="line-mask"><span style="--i:0">Things I’ve made</span></span>
-        <span class="line-mask"><span style="--i:1"><em class="serif accent">with AI tools.</em></span></span>
+        <span class="line-mask"><span style="--i:0">Automation proof,</span></span>
+        <span class="line-mask"><span style="--i:1"><em class="serif accent">not concepts.</em></span></span>
       </h1>
       <p class="page-head__lead" data-reveal style="--d:250">
         {
           cards.length > 0
-            ? 'Filter by type or search by tool. Each project opens a case study covering the problem, the process and the result.'
-            : 'Product, website and automation projects, each with a case study covering the problem, the process and the result.'
+            ? 'Three systems I built first: AI support and order agent, n8n outreach system, and WhatsApp automation. No fake clients, no fake revenue.'
+            : 'Automation systems I built, each with a case study. Earlier concept work is clearly labelled.'
         }
       </p>
       {

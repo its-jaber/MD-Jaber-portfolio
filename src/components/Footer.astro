@@ -10,9 +10,10 @@ const year = new Date().getFullYear();
       <span class="wordmark__md" aria-hidden="true">Md</span><span class="wordmark__jaber" aria-hidden="true">Jaber</span>
     </a>
     <div class="footer__row">
-      <p class="muted">© {year} {site.name}. Built with AI-assisted tools.</p>
+      <p class="muted">© {year} MD Jaber · AI Automation & Implementation Specialist · Bangladesh, Remote</p>
       <ul class="footer__links">
         <li><a href={`mailto:${site.email}`}>Email</a></li>
+        <li><a href={site.cvUrl} download>CV</a></li>
         {socials.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}
         <li><a href="#main" class="footer__top">Back to top ↑</a></li>
       </ul>

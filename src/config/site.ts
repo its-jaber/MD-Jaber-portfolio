@@ -9,48 +9,44 @@
 export const site = {
   name: 'Md Jaber',
   shortName: 'Jaber',
-  title: 'Md Jaber: Founder & AI-assisted product creator',
+  title: 'MD Jaber: AI Automation & Implementation Specialist',
+  cvUrl: '/md-jaber-cv.pdf',
   description:
-    'Portfolio of Md Jaber, founder of FloowTix. Websites, CRM setups and n8n automations created with AI tools such as Claude Code and Codex, plus no-code and CRM platforms.',
+    'Portfolio of MD Jaber, AI automation and implementation specialist in Bangladesh, remote. I build AI support agents and n8n automations: customer chat, order collection, outreach systems and WhatsApp automation.',
   // TODO(verify): location wording.
-  location: 'Bangladesh',
-  role: 'Founder · AI-assisted product creator',
+  location: 'Bangladesh, Remote',
+  role: 'AI Automation & Implementation Specialist',
   // TODO(verify): this is the email on your account. Change it if you want a different public contact address.
   email: 'mdjaber.officials@gmail.com',
   // Shown in the nav + hero. Set to false to hide the badge.
   availableForWork: true,
-  availabilityText: 'Open to new projects',
+  availabilityText: 'Open to remote junior roles and paid internships',
 
-  founder: {
-    company: 'FloowTix',
-    // TODO(verify): add the live FloowTix URL to link it (left empty = no link).
-    url: '',
-  },
 
   // Leave a URL empty to hide that link.
   socials: [
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/jaber-flowtix/' },
-    { label: 'GitHub', url: '' },
+    { label: 'GitHub', url: 'https://github.com/its-jaber' },
     { label: 'Facebook', url: '' },
     { label: 'WhatsApp', url: '' },
   ],
 } as const;
 
 /** Hero headline, split into lines for the reveal animation. `*text*` = serif accent. */
-export const heroLines = ['I turn ideas into', 'working digital', '*products.*'];
+export const heroLines = ['I build AI agents', 'and n8n automations', 'for *real business work.*'];
 
 export const heroIntro =
-  'Founder of FloowTix. I create websites, CRM setups and n8n automations by directing AI tools like Claude Code and Codex, alongside no-code and CRM platforms.';
+  'I built an AI support and order agent for online sellers. It answers product questions, never invents a price, handles bargaining within a limit, collects orders, and hands off to a human when needed. I am looking for a remote junior role, paid internship, or small paid trial.';
 
 /** Short capability words for the marquee. */
 export const marquee = [
-  'Business websites',
-  'CRM setups',
+  'AI support agents',
   'n8n automation',
-  'Claude Code',
-  'Codex',
-  'No-code tools',
-  'Product planning',
+  'WhatsApp automation',
+  'Order collection',
+  'Human handoff',
+  'Google Sheets',
+  'Prompt engineering',
 ];
 
 /**
@@ -60,48 +56,50 @@ export const marquee = [
 export const capabilities = [
   {
     index: '01',
-    title: 'Business websites',
-    body: 'Marketing sites for local businesses such as clinics, trades and gyms, focused on clear structure, mobile-friendly layouts and an easy way to get in touch.',
-    tags: ['Landing pages', 'Responsive layouts', 'Contact flows'],
+    title: 'AI support & order agents',
+    body: 'AI chat assistants that answer product questions from seller data, never invent a price, handle bargaining within a limit, collect orders, and hand off to a human when needed.',
+    tags: ['AI chat assistants', 'Guardrails', 'Human handoff'],
   },
   {
     index: '02',
-    title: 'CRM & product concepts',
-    body: 'Shaping products like FloowTix CRM and BebshaFlow: mapping how a business works into screens, data and features, then creating them with AI coding tools.',
-    tags: ['Product planning', 'Dashboards', 'CRM platforms'],
+    title: 'n8n workflow automation',
+    body: 'Connected n8n workflows for leads, email, messaging, Google Sheets and operations, so repetitive copy-paste and follow-up steps run in one system.',
+    tags: ['n8n', 'Google Sheets', 'Messenger'],
   },
   {
     index: '03',
-    title: 'n8n automation',
-    body: 'Workflows that connect forms, messaging, sheets and CRMs to cut down repetitive copy-paste and follow-up steps.',
-    tags: ['n8n', 'Integrations', 'Webhooks'],
+    title: 'Outreach & ops systems',
+    body: 'Lead generation, a personalized AI email writer, and an email sender working together in connected workflows. Systems I built, presented with no client or revenue claim.',
+    tags: ['Lead generation', 'AI email writer', 'WhatsApp automation'],
   },
   {
     index: '04',
-    title: 'AI-assisted building',
-    body: 'I’m not a traditional programmer. I plan, prompt and review while Claude Code and Codex write much of the code, then I test the result myself before sharing it.',
-    tags: ['Claude Code', 'Codex', 'No-code tools'],
+    title: 'Implementation & QA',
+    body: 'Testing AI agents for wrong answers, price guard, error paths and human handoff, with daily reports. I am now strengthening APIs, webhooks, JSON and JavaScript.',
+    tags: ['Agent testing', 'Daily reports', 'Prompt engineering'],
   },
 ];
 
 /** How a project runs. */
 export const process = [
-  { step: 'Understand', body: 'Learn how the business works today: its customers, its bottlenecks and what a useful result looks like.' },
-  { step: 'Plan', body: 'Map pages, flows and data before anything is built, so the AI tools get clear direction.' },
-  { step: 'Create', body: 'Build in small steps with Claude Code, Codex and no-code tools, reviewing each step as it lands.' },
-  { step: 'Connect', body: 'Use n8n and CRM platforms to link the tools the business already relies on.' },
+  { step: 'Understand', body: 'Learn the business problem first: who the customers are, where time goes, and what a useful result looks like.' },
+  { step: 'Map', body: 'Map the flow, data and guardrails before building, including when a human must take over.' },
+  { step: 'Build', body: 'Build in small steps with n8n and AI tools, reviewing each step as it lands.' },
+  { step: 'Test & hand off', body: 'Test error paths, wrong answers and handoff, then hand off with a clear daily report.' },
 ];
 
-/** Founder story paragraphs (About section). TODO(verify): edit freely in your own voice. */
+/** About paragraphs. */
 export const about = [
-  'I’m Md Jaber, founder of FloowTix. I work where business operations meet software: the website customers find, the CRM a team works in, and the automations that connect them.',
-  'I’m not a traditional programmer, and I don’t present myself as one. I use AI tools like Claude Code and Codex, plus no-code and CRM platforms, to turn plans into working products, and I test what they produce before I share it.',
+  'I build practical AI systems for small businesses. My main project is an AI support and order agent for online sellers. It answers product questions, never invents a price, handles bargaining within a limit, collects orders, and hands off to a human when needed.',
+  'I also built an n8n outreach system and a WhatsApp automation for doctors. I am strong in understanding business problems, prompting AI well, and building working systems with n8n and AI tools. I am now strengthening APIs, webhooks, JSON, and JavaScript.',
+  'I am honest about my level: junior, no previous job experience, but I have built real systems end to end and I can start with a small paid trial task.',
 ];
 
 /** Quick facts under the About copy. */
 export const facts = [
-  { label: 'Company', value: 'FloowTix', link: 'founder' },
-  { label: 'Focus', value: 'Websites · CRM · Automation' },
-  { label: 'Tools', value: 'Claude Code · Codex · n8n' },
-  { label: 'Based in', value: site.location },
+  { label: 'Location', value: 'Bangladesh, remote' },
+  { label: 'Focus', value: 'AI support agents · n8n automation · Implementation' },
+  { label: 'Tools', value: 'n8n · AI chat assistants · Google Sheets · Codex · Claude · Cloudflare' },
+  { label: 'Languages', value: 'Bangla native · English intermediate' },
+  { label: 'Education', value: 'SSC 2023, GPA 4.00' },
 ] as const;

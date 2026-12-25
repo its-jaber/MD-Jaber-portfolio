@@ -107,12 +107,12 @@ export default function Hero({ lines, intro, role, location, availability, child
           <motion.div className="hero__ctas" variants={fade} initial="hidden" animate="show" custom={c(1)}>
             <Magnetic>
               <a className="btn" href="/work">
-                Explore my work <span className="arrow" aria-hidden>→</span>
+                View my work <span className="arrow" aria-hidden>→</span>
               </a>
             </Magnetic>
             <Magnetic>
-              <a className="btn btn--ghost" href="#contact">
-                Start a project
+              <a className="btn btn--ghost" href="/md-jaber-cv.pdf" download>
+                Download CV
               </a>
             </Magnetic>
           </motion.div>

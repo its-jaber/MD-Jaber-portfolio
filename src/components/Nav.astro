@@ -4,7 +4,7 @@ const path = Astro.url.pathname;
 const links = [
   { href: '/work', label: 'Work' },
   { href: '/#about', label: 'About' },
-  { href: '/#services', label: 'Services' },
+  { href: '/#services', label: 'Skills' },
   { href: '/#contact', label: 'Contact' },
 ];
 ---
@@ -29,9 +29,9 @@ const links = [
       </ul>
     </nav>
 
-    <a class="nav__cta" href="/#contact">
+    <a class="nav__cta" href={site.cvUrl} download>
       {site.availableForWork && <span class="dot" aria-hidden="true" />}
-      Let’s talk
+      Download CV
     </a>
 
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
