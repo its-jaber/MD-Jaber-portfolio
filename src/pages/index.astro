@@ -158,7 +158,6 @@ const socials = site.socials.filter((s) => s.url);
             {site.email} <span class="arrow" aria-hidden="true">→</span>
           </a>
         </Magnetic>
-        <a class="btn btn--ghost" href={site.cvUrl} download>Download CV</a>
         {socials.map((s) => <a class="btn btn--ghost" href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
       </div>
     </div>

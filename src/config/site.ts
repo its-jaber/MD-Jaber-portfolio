@@ -10,7 +10,6 @@ export const site = {
   name: 'Md Jaber',
   shortName: 'Jaber',
   title: 'MD Jaber: AI Automation & Implementation Specialist',
-  cvUrl: '/md-jaber-cv.pdf',
   description:
     'Portfolio of MD Jaber, AI automation and implementation specialist in Bangladesh, remote. I build AI support agents and n8n automations: customer chat, order collection, outreach systems and WhatsApp automation.',
   // TODO(verify): location wording.

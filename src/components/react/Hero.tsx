@@ -111,8 +111,8 @@ export default function Hero({ lines, intro, role, location, availability, child
               </a>
             </Magnetic>
             <Magnetic>
-              <a className="btn btn--ghost" href="/md-jaber-cv.pdf" download>
-                Download CV
+              <a className="btn btn--ghost" href="#contact">
+                Contact me
               </a>
             </Magnetic>
           </motion.div>
