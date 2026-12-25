@@ -25,7 +25,7 @@ export const site = {
 
   // Leave a URL empty to hide that link.
   socials: [
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/jaber-flowtix/' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/mdjaber-d01/' },
     { label: 'GitHub', url: 'https://github.com/its-jaber' },
     { label: 'Facebook', url: '' },
     { label: 'WhatsApp', url: '' },
