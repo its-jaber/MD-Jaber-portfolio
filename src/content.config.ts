@@ -56,6 +56,8 @@ const projects = defineCollection({
         accent: z.string().regex(/^#[0-9a-fA-F]{6}$/).default('#ff6a3d'),
         featured: z.boolean().default(false),
         order: z.number().default(100),
+        /** Animated workflow diagram node labels (diagram, not a screenshot). */
+        workflow: z.array(z.string()).min(2).max(6).optional(),
         cover: z.string().optional(),
         coverAlt: z.string().optional(),
         /**

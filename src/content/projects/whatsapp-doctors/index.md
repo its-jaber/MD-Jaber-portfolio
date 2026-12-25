@@ -12,6 +12,7 @@ stack: ["n8n", "WhatsApp"]
 tags: ["WhatsApp automation", "Healthcare", "Human handoff"]
 accent: "#ff6a3d"
 featured: true
+workflow: ["WhatsApp", "AI Triage", "Appointment", "Doctor Notify"]
 order: 3
 ---
 

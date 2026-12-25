@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring, useTransform, type Variants } from 'framer-motion';
 import MediaFrame from './MediaFrame';
+import WorkflowDiagram from './WorkflowDiagram';
 
 export type CardProject = {
   slug: string;
@@ -17,6 +18,8 @@ export type CardProject = {
   frameLabel: string;
   /** "Concept", "UI prototype"… always shown so concept work is clearly labelled. */
   stage?: string;
+  /** Animated workflow diagram nodes (labelled diagram, never a screenshot). */
+  workflow?: string[];
   /** narrow = small native capture: shown at real size, never upscaled. */
   cover?: {
     src: string;
@@ -88,8 +91,10 @@ export default function ProjectCard({ project: p, index, wide = false }: { proje
       >
         <motion.div className="card__glow" style={{ background: glow }} aria-hidden />
         <div className="card__media">
-          <MediaFrame label={p.frameLabel} category={p.category} narrow={p.cover?.narrow} display={p.cover?.display}>
-            {p.cover?.trim ? (
+          <MediaFrame label={p.workflow ? 'Workflow diagram' : p.frameLabel} category={p.category} narrow={p.workflow ? false : p.cover?.narrow} display={p.cover?.display}>
+            {p.workflow ? (
+              <WorkflowDiagram nodes={p.workflow} title={p.title} />
+            ) : p.cover?.trim ? (
               <span className="trim" style={p.cover.trim.wrap}>
                 <img src={p.cover.src} srcSet={p.cover.srcset} sizes={`${p.cover.width}px`} width={p.cover.width} height={p.cover.height} alt={p.cover.alt} style={p.cover.trim.img} loading="lazy" decoding="async" />
               </span>
