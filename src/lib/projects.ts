@@ -162,5 +162,6 @@ export async function toCard(p: Project): Promise<CardProject> {
     frameLabel: frameLabel(p),
     stage: d.stage ? stageLabels[d.stage].label : undefined,
     cover,
+    workflow: d.workflow,
   };
 }

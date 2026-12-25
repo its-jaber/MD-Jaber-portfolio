@@ -12,6 +12,7 @@ stack: ["n8n"]
 tags: ["Lead generation", "AI email writer", "Email sender"]
 accent: "#7c5cff"
 featured: true
+workflow: ["Lead Source", "Personalized Writer", "Sender", "Reply Check"]
 order: 2
 ---
 

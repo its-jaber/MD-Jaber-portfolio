@@ -13,6 +13,7 @@ stack: ["n8n", "Messenger", "OpenRouter", "Google Sheets", "Cloudflare"]
 tags: ["AI support agent", "Order collection", "Human handoff"]
 accent: "#ff6a3d"
 featured: true
+workflow: ["Messenger", "AI Agent", "Price Guard", "Order Sheet", "Human Handoff"]
 order: 1
 links:
   demo: https://aim-api.aim-api.workers.dev/
