@@ -1,4 +1,14 @@
-# Md Jaber · Portfolio
+# MD Jaber · Portfolio
+
+**AI Automation & Implementation Specialist** · Founder of FloowTix · Bangladesh, open to remote roles
+
+Live portfolio: https://jaber.floowtix.com
+LinkedIn: https://www.linkedin.com/in/mdjaber-d01/
+Contact: mdjaber.officials@gmail.com
+
+Featured work: BebshaFlow (AI support and order agent for online sellers), n8n cold outreach system, and WhatsApp automation for doctors.
+
+---
 
 A cinematic, animated personal portfolio. Static site built with **Astro** and
 **React islands** animated with **Framer Motion**. No backend, no paid services.
